@@ -1,0 +1,1021 @@
+idDisco,title,band,genre,year,country
+1,Black Sabbath,Black Sabbath,Heavy Metal,1970,United Kingdom
+2,Paranoid,Black Sabbath,Heavy Metal,1970,United Kingdom
+3,Master of Reality,Black Sabbath,Heavy Metal,1971,United Kingdom
+4,Vol. 4,Black Sabbath,Heavy Metal,1972,United Kingdom
+5,Sabbath Bloody Sabbath,Black Sabbath,Heavy Metal,1973,United Kingdom
+6,Sabotage,Black Sabbath,Heavy Metal,1975,United Kingdom
+7,Heaven and Hell,Black Sabbath,Heavy Metal,1980,United Kingdom
+8,Mob Rules,Black Sabbath,Heavy Metal,1981,United Kingdom
+9,Master of Puppets,Metallica,Thrash Metal,1986,United States
+10,Ride the Lightning,Metallica,Thrash Metal,1984,United States
+11,Kill 'Em All,Metallica,Thrash Metal,1983,United States
+12,...And Justice for All,Metallica,Thrash Metal,1988,United States
+13,Metallica,Metallica,Heavy Metal,1991,United States
+14,Reign in Blood,Slayer,Thrash Metal,1986,United States
+15,South of Heaven,Slayer,Thrash Metal,1988,United States
+16,Seasons in the Abyss,Slayer,Thrash Metal,1990,United States
+17,Show No Mercy,Slayer,Heavy Metal,1983,United States
+18,Hell Awaits,Slayer,Thrash Metal,1985,United States
+19,Rust in Peace,Megadeth,Thrash Metal,1990,United States
+20,Peace Sells,Megadeth,Thrash Metal,1986,United States
+21,Countdown to Extinction,Megadeth,Heavy Metal,1992,United States
+22,Killing Is My Business,Megadeth,Thrash Metal,1985,United States
+23,Countdown to Extinction,Megadeth,Heavy Metal,1992,United States
+24,Among the Living,Anthrax,Thrash Metal,1987,United States
+25,Spreading the Disease,Anthrax,Thrash Metal,1985,United States
+26,State of Euphoria,Anthrax,Thrash Metal,1988,United States
+27,Persistence of Time,Anthrax,Thrash Metal,1990,United States
+28,Scream Bloody Gore,Death,Death Metal,1987,United States
+29,Leprosy,Death,Death Metal,1988,United States
+30,Spiritual Healing,Death,Death Metal,1990,United States
+31,Human,Death,Progressive Death Metal,1991,United States
+32,Individual Thought Patterns,Death,Progressive Death Metal,1993,United States
+33,Symbolic,Death,Progressive Death Metal,1995,United States
+34,The Sound of Perseverance,Death,Progressive Death Metal,1998,United States
+35,Slowly We Rot,Obituary,Death Metal,1989,United States
+36,Cause of Death,Obituary,Death Metal,1990,United States
+37,The End Complete,Obituary,Death Metal,1992,United States
+38,World Demise,Obituary,Death Metal,1994,United States
+39,Altars of Madness,Morbid Angel,Death Metal,1989,United States
+40,Blessed Are the Sick,Morbid Angel,Death Metal,1991,United States
+41,Covenant,Morbid Angel,Death Metal,1993,United States
+42,Domination,Morbid Angel,Death Metal,1995,United States
+43,Formulas Fatal to the Flesh,Morbid Angel,Death Metal,1998,United States
+44,Eaten Back to Life,Cannibal Corpse,Death Metal,1990,United States
+45,Butchered at Birth,Cannibal Corpse,Death Metal,1991,United States
+46,Tomb of the Mutilated,Cannibal Corpse,Death Metal,1992,United States
+47,The Bleeding,Cannibal Corpse,Death Metal,1994,United States
+48,Vile,Cannibal Corpse,Death Metal,1996,United States
+49,Gallery of Suicide,Cannibal Corpse,Death Metal,1998,United States
+50,Bloodthirst,Cannibal Corpse,Death Metal,1999,United States
+51,Like an Ever Flowing Stream,Dismember,Death Metal,1991,Sweden
+52,Indecent and Obscene,Dismember,Death Metal,1993,Sweden
+53,Massive Killing Capacity,Dismember,Death Metal,1995,Sweden
+54,Left Hand Path,Entombed,Death Metal,1990,Sweden
+55,Clandestine,Entombed,Death Metal,1991,Sweden
+56,Wolverine Blues,Entombed,Death Metal,1993,Sweden
+57,Dark Recollections,Carnage,Death Metal,1990,Sweden
+58,The Karelian Isthmus,Amorphis,Death Metal,1992,Finland
+59,Tales from the Thousand Lakes,Amorphis,Death-Doom Metal,1994,Finland
+60,Elegy,Amorphis,Progressive Metal,1996,Finland
+61,Tuonela,Amorphis,Progressive Metal,1999,Finland
+62,Transilvanian Hunger,Darkthrone,Black Metal,1994,Norway
+63,A Blaze in the Northern Sky,Darkthrone,Black Metal,1992,Norway
+64,Under a Funeral Moon,Darkthrone,Black Metal,1993,Norway
+65,Panzerfaust,Darkthrone,Black Metal,1995,Norway
+66,Total Death,Darkthrone,Black Metal,1996,Norway
+67,Ravishing Grimness,Darkthrone,Black Metal,1999,Norway
+68,De Mysteriis Dom Sathanas,Mayhem,Black Metal,1994,Norway
+69,Deathcrush,Mayhem,Black Metal,1987,Norway
+70,Grand Declaration of War,Mayhem,Black Metal,2000,Norway
+71,In the Nightside Eclipse,Emperor,Black Metal,1994,Norway
+72,Anthems to the Welkin at Dusk,Emperor,Black Metal,1997,Norway
+73,IX Equilibrium,Emperor,Black Metal,1999,Norway
+74,Prometheus,Emperor,Avant-garde Metal,2001,Norway
+75,Hvis Lyset Tar Oss,Burzum,Black Metal,1994,Norway
+76,Filosofem,Burzum,Black Metal,1996,Norway
+77,Burzum,Burzum,Black Metal,1992,Norway
+78,Aske,Burzum,Black Metal,1993,Norway
+79,Bergtatt,Ulver,Black Metal,1995,Norway
+80,Nattens Madrigal,Ulver,Black Metal,1997,Norway
+81,Kveldssanger,Ulver,Folk Metal,1996,Norway
+82,Storm of the Light's Bane,Dissection,Black Metal,1995,Sweden
+83,The Somberlain,Dissection,Black Metal,1993,Sweden
+84,Reinkaos,Dissection,Black Metal,2006,Sweden
+85,Panzer Division Marduk,Marduk,Black Metal,1999,Sweden
+86,Those of the Unlight,Marduk,Black Metal,1993,Sweden
+87,Opus Nocturne,Marduk,Black Metal,1994,Sweden
+88,Heaven Shall Burn... When We Are Gathered,Marduk,Black Metal,1996,Sweden
+89,Pure Holocaust,Immortal,Black Metal,1993,Norway
+90,At the Heart of Winter,Immortal,Black Metal,1999,Norway
+91,Battles in the North,Immortal,Black Metal,1995,Norway
+92,Diabolical Fullmoon Mysticism,Immortal,Black Metal,1992,Norway
+93,Blizzard Beasts,Immortal,Black Metal,1997,Norway
+94,Damned in Black,Immortal,Black Metal,2000,Norway
+95,Sons of Northern Darkness,Immortal,Black Metal,2002,Norway
+96,Nemesis Divina,Satyricon,Black Metal,1996,Norway
+97,Dark Medieval Times,Satyricon,Black Metal,1994,Norway
+98,The Shadowthrone,Satyricon,Black Metal,1994,Norway
+99,Rebel Extravaganza,Satyricon,Black Metal,1999,Norway
+100,The Spectral Sorrows,Edge of Sanity,Death Metal,1993,Sweden
+101,Crimson,Edge of Sanity,Progressive Death Metal,1996,Sweden
+102,Unorthodox,Edge of Sanity,Death Metal,1992,Sweden
+103,The Gallery,Dark Tranquillity,Melodic Death Metal,1995,Sweden
+104,The Mind's I,Dark Tranquillity,Melodic Death Metal,1997,Sweden
+105,Projector,Dark Tranquillity,Melodic Death Metal,1999,Sweden
+106,Haven,Dark Tranquillity,Melodic Death Metal,2000,Sweden
+107,The Jester Race,In Flames,Melodic Death Metal,1996,Sweden
+108,Whoracle,In Flames,Melodic Death Metal,1997,Sweden
+109,Colony,In Flames,Melodic Death Metal,1999,Sweden
+110,Clayman,In Flames,Melodic Death Metal,2000,Sweden
+111,The Acoustic Letter,In Flames,Melodic Death Metal,1999,Sweden
+112,Slaughter of the Soul,At the Gates,Melodic Death Metal,1995,Sweden
+113,Terminal Spirit Disease,At the Gates,Melodic Death Metal,1994,Sweden
+114,With Fear I Kiss the Burning Darkness,At the Gates,Death Metal,1993,Sweden
+115,The Red in the Sky Is Ours,At the Gates,Death Metal,1992,Sweden
+116,Heartwork,Carcass,Melodic Death Metal,1993,United Kingdom
+117,Necroticism,Carcass,Death Metal,1991,United Kingdom
+118,Reek of Putrefaction,Carcass,Grindcore,1988,United Kingdom
+119,Symphonies of Sickness,Carcass,Grindcore,1989,United Kingdom
+120,Swansong,Carcass,Heavy Metal,1996,United Kingdom
+121,Scum,Napalm Death,Grindcore,1987,United Kingdom
+122,From Enslavement to Obliteration,Napalm Death,Grindcore,1988,United Kingdom
+123,Harmony Corruption,Napalm Death,Death Metal,1990,United Kingdom
+124,Utopia Banished,Napalm Death,Death Metal,1992,United Kingdom
+125,Fear Emptiness Despair,Napalm Death,Death Metal,1994,United Kingdom
+126,Holy Diver,Dio,Heavy Metal,1983,United States
+127,The Last in Line,Dio,Heavy Metal,1984,United States
+128,Sacred Heart,Dio,Heavy Metal,1985,United States
+129,Dream Evil,Dio,Heavy Metal,1987,United States
+130,Lock Up the Wolves,Dio,Heavy Metal,1990,United States
+131,British Steel,Judas Priest,Heavy Metal,1980,United Kingdom
+132,Screaming for Vengeance,Judas Priest,Heavy Metal,1982,United Kingdom
+133,Painkiller,Judas Priest,Heavy Metal,1990,United Kingdom
+134,Sad Wings of Destiny,Judas Priest,Heavy Metal,1976,United Kingdom
+135,Sin After Sin,Judas Priest,Heavy Metal,1977,United Kingdom
+136,Stained Class,Judas Priest,Heavy Metal,1978,United Kingdom
+137,Killing Machine,Judas Priest,Heavy Metal,1978,United Kingdom
+138,Defenders of the Faith,Judas Priest,Heavy Metal,1984,United Kingdom
+139,Turbo,Judas Priest,Heavy Metal,1986,United Kingdom
+140,Iron Maiden,Iron Maiden,Heavy Metal,1980,United Kingdom
+141,Killers,Iron Maiden,Heavy Metal,1981,United Kingdom
+142,The Number of the Beast,Iron Maiden,Heavy Metal,1982,United Kingdom
+143,Piece of Mind,Iron Maiden,Heavy Metal,1983,United Kingdom
+144,Powerslave,Iron Maiden,Heavy Metal,1984,United Kingdom
+145,Somewhere in Time,Iron Maiden,Heavy Metal,1986,United Kingdom
+146,Seventh Son of a Seventh Son,Iron Maiden,Heavy Metal,1988,United Kingdom
+147,No Prayer for the Dying,Iron Maiden,Heavy Metal,1990,United Kingdom
+148,Fear of the Dark,Iron Maiden,Heavy Metal,1992,United Kingdom
+149,The X Factor,Iron Maiden,Heavy Metal,1995,United Kingdom
+150,Virtual XI,Iron Maiden,Heavy Metal,1998,United Kingdom
+151,Brave New World,Iron Maiden,Heavy Metal,2000,United Kingdom
+152,Melissa,Mercyful Fate,Heavy Metal,1983,Denmark
+153,Don't Break the Oath,Mercyful Fate,Heavy Metal,1984,Denmark
+154,In the Shadows,Mercyful Fate,Heavy Metal,1993,Denmark
+155,Time,Mercyful Fate,Heavy Metal,1994,Denmark
+156,Into the Unknown,Mercyful Fate,Heavy Metal,1996,Denmark
+157,Abigail,King Diamond,Heavy Metal,1987,Denmark
+158,Conspiracy,King Diamond,Heavy Metal,1989,Denmark
+159,The Eye,King Diamond,Heavy Metal,1990,Denmark
+160,Fatal Portrait,King Diamond,Heavy Metal,1986,Denmark
+161,Them,King Diamond,Heavy Metal,1988,Denmark
+162,Images and Words,Dream Theater,Progressive Metal,1992,United States
+163,Awake,Dream Theater,Progressive Metal,1994,United States
+164,Metropolis Pt. 2,Dream Theater,Progressive Metal,1999,United States
+165,Six Degrees of Inner Turbulence,Dream Theater,Progressive Metal,2002,United States
+166,Train of Thought,Dream Theater,Progressive Metal,2003,United States
+167,Octavarium,Dream Theater,Progressive Metal,2005,United States
+168,A Dramatic Turn of Events,Dream Theater,Progressive Metal,2011,United States
+169,When Dream and Day Unite,Dream Theater,Progressive Metal,1989,United States
+170,Focus,Cynic,Progressive Death Metal,1993,United States
+171,Traced in Air,Cynic,Progressive Metal,2008,United States
+172,Spheres,Pestilence,Progressive Death Metal,1993,Netherlands
+173,Testimony of the Ancients,Pestilence,Death Metal,1991,Netherlands
+174,Consuming Impulse,Pestilence,Death Metal,1989,Netherlands
+175,Mallevs Maleficarvm,Pestilence,Thrash Metal,1988,Netherlands
+176,Into the Pandemonium,Celtic Frost,Avant-garde Metal,1987,Switzerland
+177,To Mega Therion,Celtic Frost,Black Metal,1985,Switzerland
+178,Morbid Tales,Celtic Frost,Black Metal,1984,Switzerland
+179,Cold Lake,Celtic Frost,Heavy Metal,1988,Switzerland
+180,Monotheist,Celtic Frost,Doom Metal,2006,Switzerland
+181,Emperor's Return,Hellhammer,Black Metal,1984,Switzerland
+182,Apocalyptic Raids,Hellhammer,Black Metal,1984,Switzerland
+183,Somewhere Far Beyond,Blind Guardian,Power Metal,1992,Germany
+184,Imaginations from the Other Side,Blind Guardian,Power Metal,1995,Germany
+185,Nightfall in Middle-Earth,Blind Guardian,Power Metal,1998,Germany
+186,A Night at the Opera,Blind Guardian,Power Metal,2002,Germany
+187,Battalions of Fear,Blind Guardian,Power Metal,1988,Germany
+188,Follow the Blind,Blind Guardian,Power Metal,1989,Germany
+189,Tales from the Twilight World,Blind Guardian,Power Metal,1990,Germany
+190,Walls of Jericho,Helloween,Power Metal,1985,Germany
+191,Keeper of the Seven Keys Pt. 1,Helloween,Power Metal,1987,Germany
+192,Keeper of the Seven Keys Pt. 2,Helloween,Power Metal,1988,Germany
+193,Pink Bubbles Go Ape,Helloween,Heavy Metal,1991,Germany
+194,Chameleon,Helloween,Heavy Metal,1993,Germany
+195,Master of the Rings,Helloween,Power Metal,1994,Germany
+196,The Time of the Oath,Helloween,Power Metal,1996,Germany
+197,Better Than Raw,Helloween,Power Metal,1998,Germany
+198,The Hall of the Mountain King,Savatage,Progressive Metal,1987,United States
+199,Gutter Ballet,Savatage,Progressive Metal,1989,United States
+200,Streets: A Rock Opera,Savatage,Progressive Metal,1991,United States
+201,Edge of Thorns,Savatage,Progressive Metal,1993,United States
+202,Handful of Rain,Savatage,Progressive Metal,1994,United States
+203,Dead Winter Dead,Savatage,Progressive Metal,1995,United States
+204,The Wake of Magellan,Savatage,Progressive Metal,1997,United States
+205,Black One,Sunn O))),Drone Doom,2005,United States
+206,Monoliths and Dimensions,Sunn O))),Drone Doom,2009,United States
+207,Dopesmoker,Sleep,Doom Metal,2003,United States
+208,Holy Mountain,Sleep,Doom Metal,1992,United States
+209,Sleep's Holy Mountain,Sleep,Doom Metal,1992,United States
+210,Epicus Doomicus Metallicus,Candlemass,Doom Metal,1986,Sweden
+211,Nightfall,Candlemass,Doom Metal,1987,Sweden
+212,Ancient Dreams,Candlemass,Doom Metal,1988,Sweden
+213,Tales of Creation,Candlemass,Doom Metal,1989,Sweden
+214,Chapter VI,Candlemass,Doom Metal,1992,Sweden
+215,Dactylis Glomerata,Candlemass,Doom Metal,1998,Sweden
+216,Turn Loose the Swans,My Dying Bride,Doom Metal,1993,United Kingdom
+217,As the Flower Withers,My Dying Bride,Death-Doom Metal,1992,United Kingdom
+218,The Angel and the Dark River,My Dying Bride,Doom Metal,1995,United Kingdom
+219,Like Gods of the Sun,My Dying Bride,Doom Metal,1996,United Kingdom
+220,34.788%... Complete,My Dying Bride,Doom Metal,1998,United Kingdom
+221,The Light at the End of the World,My Dying Bride,Doom Metal,1999,United Kingdom
+222,Serenades,Anathema,Death-Doom Metal,1993,United Kingdom
+223,The Silent Enigma,Anathema,Death-Doom Metal,1995,United Kingdom
+224,Eternity,Anathema,Doom Metal,1996,United Kingdom
+225,Alternative 4,Anathema,Alternative Rock,1998,United Kingdom
+226,Judgement,Anathema,Alternative Rock,1999,United Kingdom
+227,Forest of Equilibrium,Cathedral,Doom Metal,1991,United Kingdom
+228,The Ethereal Mirror,Cathedral,Doom Metal,1993,United Kingdom
+229,The Carnival Bizarre,Cathedral,Doom Metal,1995,United Kingdom
+230,Supernatural Birth Machine,Cathedral,Doom Metal,1996,United Kingdom
+231,Autumn Aurora,Drudkh,Atmospheric Black Metal,2004,Ukraine
+232,Blood in Our Wells,Drudkh,Atmospheric Black Metal,2006,Ukraine
+233,Forgotten Legends,Drudkh,Atmospheric Black Metal,2003,Ukraine
+234,Estrangement,Drudkh,Atmospheric Black Metal,2010,Ukraine
+235,Eternal Turn of the Wheel,Drudkh,Atmospheric Black Metal,2012,Ukraine
+236,Panopticon,Agalloch,Post-Black Metal,2012,United States
+237,The Mantle,Agalloch,Post-Black Metal,2002,United States
+238,Ashes Against the Grain,Agalloch,Post-Black Metal,2006,United States
+239,Pale Folklore,Agalloch,Post-Black Metal,1999,United States
+240,Marrow of the Spirit,Agalloch,Post-Black Metal,2010,United States
+241,Crack the Skye,Mastodon,Progressive Metal,2009,United States
+242,Leviathan,Mastodon,Progressive Metal,2004,United States
+243,Blood Mountain,Mastodon,Progressive Metal,2006,United States
+244,Remission,Mastodon,Sludge Metal,2002,United States
+245,The Hunter,Mastodon,Progressive Metal,2011,United States
+246,Once More 'Round the Sun,Mastodon,Progressive Metal,2014,United States
+247,Lateralus,Tool,Progressive Metal,2001,United States
+248,Aenima,Tool,Progressive Metal,1996,United States
+249,Undertow,Tool,Progressive Metal,1993,United States
+250,10000 Days,Tool,Progressive Metal,2006,United States
+251,Fear Inoculum,Tool,Progressive Metal,2019,United States
+252,Oceanic,Isis,Post-Metal,2002,United States
+253,Panopticon,Isis,Post-Metal,2004,United States
+254,In the Absence of Truth,Isis,Post-Metal,2006,United States
+255,Wavering Radiant,Isis,Post-Metal,2009,United States
+256,Through Silver in Blood,Neurosis,Post-Metal,1996,United States
+257,Times of Grace,Neurosis,Post-Metal,1999,United States
+258,A Sun That Never Sets,Neurosis,Post-Metal,2001,United States
+259,The Eye of Every Storm,Neurosis,Post-Metal,2004,United States
+260,Given to the Rising,Neurosis,Post-Metal,2007,United States
+261,Breeding the Spawn,Suffocation,Death Metal,1993,United States
+262,Effigy of the Forgotten,Suffocation,Death Metal,1991,United States
+263,Pierced from Within,Suffocation,Death Metal,1995,United States
+264,Despise the Sun,Suffocation,Death Metal,1998,United States
+265,None So Vile,Cryptopsy,Death Metal,1996,Canada
+266,Blasphemy Made Flesh,Cryptopsy,Death Metal,1994,Canada
+267,Whisper Supremacy,Cryptopsy,Death Metal,1998,Canada
+268,And Then You'll Beg,Cryptopsy,Death Metal,2000,Canada
+269,Unquestionable Presence,Atheist,Progressive Death Metal,1991,United States
+270,Piece of Time,Atheist,Progressive Death Metal,1990,United States
+271,Elements,Atheist,Progressive Death Metal,1993,United States
+272,Nespithe,Demilich,Death Metal,1993,Finland
+273,Crimson Glory,Crimson Glory,Progressive Metal,1986,United States
+274,Transcendence,Crimson Glory,Progressive Metal,1988,United States
+275,Strange and Beautiful,Crimson Glory,Progressive Metal,1991,United States
+276,Testimony,Crimson Glory,Progressive Metal,2005,United States
+277,Panopticon,Agalloch,Post-Black Metal,2012,United States
+278,Dopamine,Neurosis,Post-Metal,2016,United States
+279,The Wake,Neurosis,Post-Metal,2016,United States
+280,Ride for Revenge,Ride for Revenge,Black Metal,2005,Finland
+281,Werewolf,Satanic Warmaster,Black Metal,2007,Finland
+282,Strength and Honour,Satanic Warmaster,Black Metal,2006,Finland
+283,Carelian Satanist Madness,Satanic Warmaster,Black Metal,2005,Finland
+284,Trident Wolf Eclipse,Watain,Black Metal,2018,Sweden
+285,Sworn to the Dark,Watain,Black Metal,2007,Sweden
+286,Lawless Darkness,Watain,Black Metal,2010,Sweden
+287,Wild Hunt,Watain,Black Metal,2013,Sweden
+288,Casus Luciferi,Watain,Black Metal,2003,Sweden
+289,Norden,Manegarm,Viking Metal,2015,Sweden
+290,Dodsfard,Manegarm,Viking Metal,2003,Sweden
+291,Havets Vargar,Manegarm,Viking Metal,2006,Sweden
+292,Nordstorm,Manegarm,Viking Metal,2011,Sweden
+293,Hammerheart,Bathory,Viking Metal,1990,Sweden
+294,Nordland I,Bathory,Viking Metal,2002,Sweden
+295,Nordland II,Bathory,Viking Metal,2003,Sweden
+296,Blood Fire Death,Bathory,Black Metal,1988,Sweden
+297,Twilight of the Gods,Bathory,Viking Metal,1991,Sweden
+298,Requiem,Bathory,Heavy Metal,1994,Sweden
+299,Under the Sign of the Black Mark,Bathory,Black Metal,1987,Sweden
+300,The Return,Bathory,Black Metal,1985,Sweden
+301,Bathory,Bathory,Black Metal,1984,Sweden
+302,Roots,Sepultura,Groove Metal,1996,Brazil
+303,Chaos A.D.,Sepultura,Groove Metal,1993,Brazil
+304,Arise,Sepultura,Thrash Metal,1991,Brazil
+305,Beneath the Remains,Sepultura,Thrash Metal,1989,Brazil
+306,Schizophrenia,Sepultura,Thrash Metal,1987,Brazil
+307,Morbid Visions,Sepultura,Black Metal,1986,Brazil
+308,The Ritual,Testament,Thrash Metal,1992,United States
+309,Low,Testament,Thrash Metal,1994,United States
+310,Demonic,Testament,Death Metal,1997,United States
+311,The Gathering,Testament,Thrash Metal,1999,United States
+312,The Legacy,Testament,Thrash Metal,1987,United States
+313,The New Order,Testament,Thrash Metal,1988,United States
+314,Practice What You Preach,Testament,Thrash Metal,1989,United States
+315,Souls of Black,Testament,Thrash Metal,1990,United States
+316,Darkness Descends,Dark Angel,Thrash Metal,1986,United States
+317,Leave Scars,Dark Angel,Thrash Metal,1989,United States
+318,Time Does Not Heal,Dark Angel,Thrash Metal,1991,United States
+319,Bonded by Blood,Exodus,Thrash Metal,1985,United States
+320,Pleasures of the Flesh,Exodus,Thrash Metal,1987,United States
+321,Fabulous Disaster,Exodus,Thrash Metal,1989,United States
+322,Impact Is Imminent,Exodus,Thrash Metal,1990,United States
+323,Force of Habit,Exodus,Thrash Metal,1992,United States
+324,Tempo of the Damned,Exodus,Thrash Metal,2004,United States
+325,World Painted Blood,Slayer,Thrash Metal,2009,United States
+326,Christ Illusion,Slayer,Thrash Metal,2006,United States
+327,Divine Intervention,Slayer,Thrash Metal,1994,United States
+328,Power Metal,Pantera,Glam Metal,1988,United States
+329,Cowboys from Hell,Pantera,Groove Metal,1990,United States
+330,Vulgar Display of Power,Pantera,Groove Metal,1992,United States
+331,Far Beyond Driven,Pantera,Groove Metal,1994,United States
+332,The Great Southern Trendkill,Pantera,Groove Metal,1996,United States
+333,Official Live: 101 Proof,Pantera,Groove Metal,1997,United States
+334,Reinventing the Steel,Pantera,Groove Metal,2000,United States
+335,Arise,Sepultura,Thrash Metal,1991,Brazil
+336,Wolverine Blues,Entombed,Death Metal,1993,Sweden
+337,None So Vile,Cryptopsy,Death Metal,1996,Canada
+338,Shadows of the Past,Sentenced,Death Metal,1992,Finland
+339,North from Here,Sentenced,Melodic Death Metal,1993,Finland
+340,Amok,Sentenced,Melodic Death Metal,1995,Finland
+341,Down,Sentenced,Gothic Metal,1996,Finland
+342,Frozen,Sentenced,Gothic Metal,1998,Finland
+343,Crimson,Sentenced,Gothic Metal,2000,Finland
+344,The Cold White Light,Sentenced,Gothic Metal,2002,Finland
+345,The Funeral Album,Sentenced,Gothic Metal,2005,Finland
+346,Gloomy Breeze of Dying Time,Sentenced,Doom Metal,1993,Finland
+347,Nightwish,Nightwish,Symphonic Metal,1997,Finland
+348,Oceanborn,Nightwish,Symphonic Metal,1998,Finland
+349,Wishmaster,Nightwish,Symphonic Metal,2000,Finland
+350,Century Child,Nightwish,Symphonic Metal,2002,Finland
+351,Once,Nightwish,Symphonic Metal,2004,Finland
+352,Dark Passion Play,Nightwish,Symphonic Metal,2007,Finland
+353,Imaginaerum,Nightwish,Symphonic Metal,2011,Finland
+354,Endless Forms Most Beautiful,Nightwish,Symphonic Metal,2015,Finland
+355,Human. :II: Nature.,Nightwish,Symphonic Metal,2020,Finland
+356,Epica,Epica,Symphonic Metal,2003,Netherlands
+357,Consign to Oblivion,Epica,Symphonic Metal,2005,Netherlands
+358,The Divine Conspiracy,Epica,Symphonic Metal,2007,Netherlands
+359,Design Your Universe,Epica,Symphonic Metal,2009,Netherlands
+360,Requiem for the Indifferent,Epica,Symphonic Metal,2012,Netherlands
+361,The Quantum Enigma,Epica,Symphonic Metal,2014,Netherlands
+362,The Holographic Principle,Epica,Symphonic Metal,2016,Netherlands
+363,Symphony X,Symphony X,Progressive Metal,1994,United States
+364,The Damnation Game,Symphony X,Progressive Metal,1995,United States
+365,The Divine Wings of Tragedy,Symphony X,Progressive Metal,1997,United States
+366,Twilight in Olympus,Symphony X,Progressive Metal,1998,United States
+367,V: The New Mythology Suite,Symphony X,Progressive Metal,2000,United States
+368,The Odyssey,Symphony X,Progressive Metal,2002,United States
+369,Paradise Lost,Symphony X,Progressive Metal,2007,United States
+370,Iconoclast,Symphony X,Progressive Metal,2011,United States
+371,Underworld,Symphony X,Progressive Metal,2015,United States
+372,Brave,Marillion,Progressive Rock,1994,United Kingdom
+373,Misplaced Childhood,Marillion,Progressive Rock,1985,United Kingdom
+374,Script for a Jester's Tear,Marillion,Progressive Rock,1983,United Kingdom
+375,Clutching at Straws,Marillion,Progressive Rock,1987,United Kingdom
+376,Dead Winter Dead,Savatage,Progressive Metal,1995,United States
+377,Operation: Mindcrime,Queensryche,Progressive Metal,1988,United States
+378,Empire,Queensryche,Progressive Metal,1990,United States
+379,Rage for Order,Queensryche,Progressive Metal,1986,United States
+380,Promised Land,Queensryche,Progressive Metal,1994,United States
+381,Warning,Queensryche,Heavy Metal,1984,United States
+382,The Warning,Queensryche,Heavy Metal,1984,United States
+383,Mindcrime at the Moore,Queensryche,Progressive Metal,2007,United States
+384,Neon Noir,Sentenced,Gothic Metal,2023,Finland
+385,Gothic,Paradise Lost,Gothic Metal,1991,United Kingdom
+386,Icon,Paradise Lost,Gothic Metal,1993,United Kingdom
+387,Draconian Times,Paradise Lost,Gothic Metal,1995,United Kingdom
+388,One Second,Paradise Lost,Gothic Metal,1997,United Kingdom
+389,Host,Paradise Lost,Gothic Rock,1999,United Kingdom
+390,Believe in Nothing,Paradise Lost,Gothic Metal,2001,United Kingdom
+391,Symbol of Life,Paradise Lost,Gothic Metal,2002,United Kingdom
+392,Lost Paradise,Paradise Lost,Death-Doom Metal,1990,United Kingdom
+393,Shades of God,Paradise Lost,Gothic Metal,1992,United Kingdom
+394,Faith No More,The Real Thing,Alternative Metal,1989,United States
+395,Angel Dust,Faith No More,Alternative Metal,1992,United States
+396,King for a Day Fool for a Lifetime,Faith No More,Alternative Metal,1995,United States
+397,Album of the Year,Faith No More,Alternative Metal,1997,United States
+398,Sol Invictus,Faith No More,Alternative Metal,2015,United States
+399,Dirt,Alice in Chains,Alternative Metal,1992,United States
+400,Facelift,Alice in Chains,Alternative Metal,1990,United States
+401,Jar of Flies,Alice in Chains,Alternative Metal,1994,United States
+402,Alice in Chains,Alice in Chains,Alternative Metal,1995,United States
+403,Black Gives Way to Blue,Alice in Chains,Alternative Metal,2009,United States
+404,The Devil Put Dinosaurs Here,Alice in Chains,Alternative Metal,2013,United States
+405,Superunknown,Soundgarden,Alternative Metal,1994,United States
+406,Badmotorfinger,Soundgarden,Alternative Metal,1991,United States
+407,Louder Than Love,Soundgarden,Alternative Metal,1989,United States
+408,Down on the Upside,Soundgarden,Alternative Metal,1996,United States
+409,Ultramega OK,Soundgarden,Alternative Metal,1988,United States
+410,Failure to Thrive,Integrity,Metalcore,1994,United States
+411,Systems Overload,Integrity,Metalcore,1995,United States
+412,Humanity Is the Devil,Integrity,Metalcore,1996,United States
+413,The Blackest Curse,Integrity,Metalcore,2010,United States
+414,Suicide Black Snake,Integrity,Metalcore,2016,United States
+415,Storm the Gates,Grave,Death Metal,2018,Sweden
+416,Into the Grave,Grave,Death Metal,1991,Sweden
+417,You'll Never See...,Grave,Death Metal,1992,Sweden
+418,Soulless,Grave,Death Metal,1994,Sweden
+419,Hating Life,Grave,Death Metal,1996,Sweden
+420,Back from the Grave,Grave,Death Metal,2002,Sweden
+421,Dominion VIII,Grave,Death Metal,2008,Sweden
+422,Into the Grave,Grave,Death Metal,1991,Sweden
+423,Gorguts,Considered Dead,Death Metal,1991,Canada
+424,The Erosion of Sanity,Gorguts,Death Metal,1993,Canada
+425,Obscura,Gorguts,Death Metal,1998,Canada
+426,From Wisdom to Hate,Gorguts,Death Metal,2001,Canada
+427,Colored Sands,Gorguts,Death Metal,2013,Canada
+428,Pleiades' Dust,Gorguts,Death Metal,2016,Canada
+429,Dreaming in Darkness,Deathmoor,Death Metal,1995,Poland
+430,Soulreaper,Written in Blood,Death Metal,2000,Sweden
+431,Fire of Black Winds,Deathspell Omega,Black Metal,2006,France
+432,Inquisitors of Satan,Deathspell Omega,Black Metal,2002,France
+433,Si Monumentum Requires Circumspice,Deathspell Omega,Black Metal,2004,France
+434,Fas - Ite Maledicti in Ignem,Deathspell Omega,Black Metal,2007,France
+435,Paracletus,Deathspell Omega,Black Metal,2010,France
+436,The Synarchy of Molten Bones,Deathspell Omega,Black Metal,2016,France
+437,Verminous,The Crown,Melodic Death Metal,2021,Sweden
+438,Death Is Not Dead,The Crown,Melodic Death Metal,2015,Sweden
+439,Crowned in Terror,The Crown,Melodic Death Metal,2002,Sweden
+440,Hell Is Here,The Crown,Melodic Death Metal,1999,Sweden
+441,Deathrace King,The Crown,Melodic Death Metal,2000,Sweden
+442,Eternal Death,The Crown,Melodic Death Metal,1997,Sweden
+443,Plague Angel,Marduk,Black Metal,2004,Sweden
+444,Rom 5:12,Marduk,Black Metal,2007,Sweden
+445,Wormwood,Marduk,Black Metal,2009,Sweden
+446,Serpent Sermon,Marduk,Black Metal,2012,Sweden
+447,Frontschwein,Marduk,Black Metal,2015,Sweden
+448,Viktoria,Marduk,Black Metal,2018,Sweden
+449,Covenant,Marduk,Black Metal,1994,Sweden
+450,Nightwings,Nocturnus,Death Metal,1997,United States
+451,The Key,Nocturnus,Death Metal,1990,United States
+452,Thresholds,Nocturnus,Death Metal,1992,United States
+453,Spiritual Healing,Death,Death Metal,1990,United States
+454,Voivod,War and Pain,Thrash Metal,1984,Canada
+455,Rrroooaaarrr,Voivod,Thrash Metal,1986,Canada
+456,Killing Technology,Voivod,Thrash Metal,1987,Canada
+457,Dimension Hatross,Voivod,Progressive Metal,1988,Canada
+458,Nothingface,Voivod,Progressive Metal,1989,Canada
+459,Angel Rat,Voivod,Progressive Metal,1991,Canada
+460,The Outer Limits,Voivod,Progressive Metal,1993,Canada
+461,Negatron,Voivod,Heavy Metal,1995,Canada
+462,The Flesh,Immolation,Death Metal,2007,United States
+463,Here in After,Immolation,Death Metal,1996,United States
+464,Dawn of Possession,Immolation,Death Metal,1991,United States
+465,Close to a World Below,Immolation,Death Metal,2000,United States
+466,Unholy Cult,Immolation,Death Metal,2002,United States
+467,Shadows in the Light,Immolation,Death Metal,2007,United States
+468,Kingdom of Conspiracy,Immolation,Death Metal,2013,United States
+469,Atonement,Immolation,Death Metal,2017,United States
+470,Wolfheart,Amorphis,Death Metal,1994,Finland
+471,Am Universum,Amorphis,Progressive Metal,2001,Finland
+472,Far from the Sun,Amorphis,Progressive Metal,2003,Finland
+473,Eclipse,Amorphis,Progressive Metal,2006,Finland
+474,Silent Waters,Amorphis,Progressive Metal,2007,Finland
+475,Skyforger,Amorphis,Progressive Metal,2009,Finland
+476,The Beginning of Times,Amorphis,Progressive Metal,2011,Finland
+477,Circle,Amorphis,Progressive Metal,2013,Finland
+478,Under the Red Cloud,Amorphis,Progressive Metal,2015,Finland
+479,Queen of Time,Amorphis,Progressive Metal,2018,Finland
+480,Halo,Amorphis,Progressive Metal,2022,Finland
+481,Deathcrush,Mayhem,Black Metal,1987,Norway
+482,A Grand Declaration of War,Mayhem,Avant-garde Black Metal,2000,Norway
+483,Chimera,Mayhem,Black Metal,2004,Norway
+484,Ordo Ad Chao,Mayhem,Black Metal,2007,Norway
+485,Esoteric Warfare,Mayhem,Black Metal,2014,Norway
+486,Daemon,Mayhem,Black Metal,2019,Norway
+487,Kold,Endstille,Black Metal,2001,Germany
+488,Dominanz,Endstille,Black Metal,2003,Germany
+489,Navigator,Endstille,Black Metal,2004,Germany
+490,Verführer,Endstille,Black Metal,2006,Germany
+491,Kapitulation,Endstille,Black Metal,2008,Germany
+492,Infektion 1347,Endstille,Black Metal,2010,Germany
+493,Zwielicht,Endstille,Black Metal,2013,Germany
+494,Triumph of Death,Hellhammer,Black Metal,1983,Switzerland
+495,Walpurgis - Sabbath of Lust,Hellhammer,Black Metal,1983,Switzerland
+496,The Rite of Darkness,Hellhammer,Black Metal,1983,Switzerland
+497,Satanic Rites,Hellhammer,Black Metal,1983,Switzerland
+498,Reek of Putrefaction,Carcass,Grindcore,1988,United Kingdom
+499,The Rack,Asphyx,Death-Doom Metal,1992,Netherlands
+500,Last One on Earth,Asphyx,Death Metal,1992,Netherlands
+501,Crush the Cenotaph,Asphyx,Death Metal,1994,Netherlands
+502,God Cries,Asphyx,Death Metal,1996,Netherlands
+503,On the Wings of Inferno,Asphyx,Death Metal,2000,Netherlands
+504,Death...the Brutal Way,Asphyx,Death Metal,2009,Netherlands
+505,Deathhammer,Asphyx,Death Metal,2012,Netherlands
+506,Incoming Death,Asphyx,Death Metal,2016,Netherlands
+507,Necroceros,Asphyx,Death Metal,2021,Netherlands
+508,Blood Tsunami,Blood Tsunami,Thrash Metal,2006,Norway
+509,Grave Condition,Blood Tsunami,Thrash Metal,2008,Norway
+510,For Faen!,Blood Tsunami,Thrash Metal,2013,Norway
+511,Onwards into Battle,Blood Tsunami,Thrash Metal,2022,Norway
+512,In the Rectory of the Bizarre Reverend,Reverend Bizarre,Epic Doom Metal,2002,Finland
+513,Crush the Insects,Reverend Bizarre,Epic Doom Metal,2003,Finland
+514,II: Crush the Insects,Reverend Bizarre,Epic Doom Metal,2005,Finland
+515,So Long Suckers,Reverend Bizarre,Epic Doom Metal,2005,Finland
+516,III: So Long Suckers,Reverend Bizarre,Epic Doom Metal,2007,Finland
+517,A Descent into the Maelstrom,Reverend Bizarre,Epic Doom Metal,2003,Finland
+518,You Can't Cut What You Can't See,EyeHateGod,Sludge Metal,1993,United States
+519,Take as Needed for Pain,EyeHateGod,Sludge Metal,1993,United States
+520,Dopesick,EyeHateGod,Sludge Metal,1996,United States
+521,Confederacy of Ruined Lives,EyeHateGod,Sludge Metal,2000,United States
+522,EyeHateGod,EyeHateGod,Sludge Metal,2014,United States
+523,A History of Nomadic Behavior,EyeHateGod,Sludge Metal,2021,United States
+524,Southern Isolation,Buzzov-en,Sludge Metal,1992,United States
+525,At a Loss,Buzzov-en,Sludge Metal,1998,United States
+526,Violence in Process,Buzzov-en,Sludge Metal,2009,United States
+527,Goya,6,Sludge Metal,2012,United States
+528,The Game,High on Fire,Sludge Metal,2000,United States
+529,Surrounded by Thieves,High on Fire,Sludge Metal,2002,United States
+530,Blessed Black Wings,High on Fire,Sludge Metal,2005,United States
+531,Death Is This Communion,High on Fire,Sludge Metal,2007,United States
+532,Snakes for the Divine,High on Fire,Heavy Metal,2010,United States
+533,De Vermis Mysteriis,High on Fire,Heavy Metal,2012,United States
+534,Luminiferous,High on Fire,Heavy Metal,2015,United States
+535,Electric Messiah,High on Fire,Heavy Metal,2018,United States
+536,Cometh the Storm,High on Fire,Heavy Metal,2024,United States
+537,Planet Caravan,Pentagram,Doom Metal,1993,United States
+538,Day of Reckoning,Pentagram,Doom Metal,1987,United States
+539,Be Forewarned,Pentagram,Doom Metal,1994,United States
+540,Review Your Choices,Pentagram,Doom Metal,1999,United States
+541,Show 'Em How,Pentagram,Doom Metal,2011,United States
+542,Curious Volume,Pentagram,Doom Metal,2015,United States
+543,From the Void,Pentagram,Doom Metal,1993,United States
+544,Distant Sadness,Skepticism,Funeral Doom Metal,1995,Finland
+545,Stormcrowfleet,Skepticism,Funeral Doom Metal,1995,Finland
+546,Lead and Aether,Skepticism,Funeral Doom Metal,1998,Finland
+547,Farmakon,Skepticism,Funeral Doom Metal,2003,Finland
+548,Alloy,Skepticism,Funeral Doom Metal,2008,Finland
+549,Ordeal,Skepticism,Funeral Doom Metal,2015,Finland
+550,The Futile Fires,Skepticism,Funeral Doom Metal,2022,Finland
+551,Worship,Worship,Funeral Doom Metal,2002,Germany
+552,Last Tape Before Doomsday,Worship,Funeral Doom Metal,2007,Germany
+553,Dooom,Worship,Funeral Doom Metal,2010,Germany
+554,Palace of Worms,Mournful Congregation,Funeral Doom Metal,2005,Australia
+555,The Unspoken Hymns,Mournful Congregation,Funeral Doom Metal,2009,Australia
+556,The Book of Kings,Mournful Congregation,Funeral Doom Metal,2011,Australia
+557,The Incubus of Karma,Mournful Congregation,Funeral Doom Metal,2018,Australia
+558,The Monad of Creation,Mournful Congregation,Funeral Doom Metal,2005,Australia
+559,Silexcare,Evoken,Funeral Doom Metal,2005,United States
+560,Antithesis of Light,Evoken,Funeral Doom Metal,2005,United States
+561,Quietus,Evoken,Funeral Doom Metal,2001,United States
+562,A Caress of the Void,Evoken,Funeral Doom Metal,2007,United States
+563,Atra Mors,Evoken,Funeral Doom Metal,2012,United States
+564,Hypnagogia,Evoken,Funeral Doom Metal,2018,United States
+565,Choirs of the Eye,Katatonia,Progressive Metal,2003,Sweden
+566,Viva Emptiness,Katatonia,Gothic Metal,2003,Sweden
+567,The Great Cold Distance,Katatonia,Gothic Metal,2006,Sweden
+568,Night Is the New Day,Katatonia,Gothic Metal,2009,Sweden
+569,Dead End Kings,Katatonia,Gothic Metal,2012,Sweden
+570,Dethroned & Uncrowned,Katatonia,Gothic Metal,2013,Sweden
+571,The Fall of Hearts,Katatonia,Progressive Metal,2016,Sweden
+572,City Burials,Katatonia,Progressive Metal,2020,Sweden
+573,Dance of December Souls,Katatonia,Death-Doom Metal,1993,Sweden
+574,Brave Murder Day,Katatonia,Death-Doom Metal,1996,Sweden
+575,Discouraged Ones,Katatonia,Gothic Metal,1998,Sweden
+576,Tonight's Decision,Katatonia,Gothic Metal,1999,Sweden
+577,Last Fair Deal Gone Down,Katatonia,Gothic Metal,2001,Sweden
+578,Brave Yester Days,Katatonia,Death-Doom Metal,1996,Sweden
+579,Violent Sleep of Reason,Meshuggah,Djent,2016,Sweden
+580,obZen,Meshuggah,Djent,2008,Sweden
+581,Nothing,Meshuggah,Djent,2002,Sweden
+582,Chaosphere,Meshuggah,Djent,1998,Sweden
+583,Destroy Erase Improve,Meshuggah,Djent,1995,Sweden
+584,Contradictions Collapse,Meshuggah,Progressive Metal,1991,Sweden
+585,Catch Thirty-Three,Meshuggah,Djent,2005,Sweden
+586,Koloss,Meshuggah,Djent,2012,Sweden
+587,The Violent Sleep of Reason,Meshuggah,Djent,2016,Sweden
+588,Immutable,Meshuggah,Djent,2022,Sweden
+589,Empire of the Obscene,Malevolent Creation,Death Metal,1991,United States
+590,Retribution,Malevolent Creation,Death Metal,1992,United States
+591,Stillborn,Malevolent Creation,Death Metal,1993,United States
+592,In Cold Blood,Malevolent Creation,Death Metal,1997,United States
+593,The Fine Art of Murder,Malevolent Creation,Death Metal,1996,United States
+594,Joe's Garage,Frank Zappa,Progressive Rock,1979,United States
+595,Obscura,Gorguts,Death Metal,1998,Canada
+596,Considered Dead,Gorguts,Death Metal,1991,Canada
+597,The Erosion of Sanity,Gorguts,Death Metal,1993,Canada
+598,The Spectral Sorrows,Edge of Sanity,Death Metal,1993,Sweden
+599,Morbus Chron,Sleepers in the Rift,Death Metal,2011,Sweden
+600,Sweven,Morbus Chron,Death Metal,2014,Sweden
+601,Into Darkness,Winter,Death-Doom Metal,1990,United States
+602,Beneath the Veil,Ahab,Funeral Doom Metal,2018,Germany
+603,The Call of the Wretched Sea,Ahab,Funeral Doom Metal,2006,Germany
+604,The Divinity of Oceans,Ahab,Funeral Doom Metal,2009,Germany
+605,The Giant,Ahab,Funeral Doom Metal,2012,Germany
+606,Frozen in Time,Obituary,Death Metal,2005,United States
+607,Darkest Day,Obituary,Death Metal,2009,United States
+608,Inked in Blood,Obituary,Death Metal,2014,United States
+609,Obituary,Obituary,Death Metal,2017,United States
+610,Dying of Everything,Obituary,Death Metal,2023,United States
+611,In Flames,The Jester Race,Melodic Death Metal,1996,Sweden
+612,Nuclear Blast Records 2000,Various Artists,Death Metal,2000,Various
+613,Terror of the North,1349,Black Metal,2003,Norway
+614,Liberation,1349,Black Metal,2003,Norway
+615,Beyond the Apocalypse,1349,Black Metal,2004,Norway
+616,Hellfire,1349,Black Metal,2005,Norway
+617,Revelations of the Black Flame,1349,Experimental Black Metal,2009,Norway
+618,Demonoir,1349,Black Metal,2010,Norway
+619,Massive Cauldron of Chaos,1349,Black Metal,2014,Norway
+620,The Infernal Pathway,1349,Black Metal,2019,Norway
+621,Abysmal,Amon Amarth,Death Metal,1998,Sweden
+622,The Avenger,Amon Amarth,Melodic Death Metal,1999,Sweden
+623,The Crusher,Amon Amarth,Melodic Death Metal,2001,Sweden
+624,Versus the World,Amon Amarth,Melodic Death Metal,2002,Sweden
+625,Fate of Norns,Amon Amarth,Melodic Death Metal,2004,Sweden
+626,With Oden on Our Side,Amon Amarth,Melodic Death Metal,2006,Sweden
+627,Twilight of the Thunder God,Amon Amarth,Melodic Death Metal,2008,Sweden
+628,Surtur Rising,Amon Amarth,Melodic Death Metal,2011,Sweden
+629,Deceiver of the Gods,Amon Amarth,Melodic Death Metal,2013,Sweden
+630,Jomsviking,Amon Amarth,Melodic Death Metal,2016,Sweden
+631,Berserker,Amon Amarth,Melodic Death Metal,2019,Sweden
+632,The Great Heathen Army,Amon Amarth,Melodic Death Metal,2022,Sweden
+633,Soulfly,Soulfly,Nu Metal,1998,Brazil
+634,Primitive,Soulfly,Nu Metal,2000,Brazil
+635,3,Soulfly,Nu Metal,2002,Brazil
+636,Prophecy,Soulfly,Nu Metal,2004,Brazil
+637,Dark Ages,Soulfly,Groove Metal,2005,Brazil
+638,Conquer,Soulfly,Groove Metal,2008,Brazil
+639,Omen,Soulfly,Groove Metal,2010,Brazil
+640,Blood Ritual,Samael,Black Metal,1992,Switzerland
+641,Ceremony of Opposites,Samael,Black Metal,1994,Switzerland
+642,Passage,Samael,Industrial Black Metal,1996,Switzerland
+643,Exodus,Samael,Industrial Metal,1998,Switzerland
+644,Reign of Light,Samael,Industrial Metal,2004,Switzerland
+645,Solar Soul,Samael,Industrial Metal,2007,Switzerland
+646,Era One,Samael,Industrial Metal,2017,Switzerland
+647,On the Origin of Species,Samael,Industrial Metal,2023,Switzerland
+648,Roots of the Capricorn,Samael,Black Metal,1991,Switzerland
+649,Initiation,Samael,Black Metal,1994,Switzerland
+650,Worship Him,Samael,Black Metal,1991,Switzerland
+651,Mortem,Avulsed,Death Metal,1994,Spain
+652,Yearning for the Grotesque,Avulsed,Death Metal,1997,Spain
+653,Stabwound,Avulsed,Death Metal,1999,Spain
+654,Gorespattered Suicide,Avulsed,Death Metal,2002,Spain
+655,Cyberwar,Avulsed,Death Metal,2005,Spain
+656,Ritual Zombi,Avulsed,Death Metal,2009,Spain
+657,The Last Warning,Avulsed,Death Metal,2014,Spain
+658,Legions Awake,Sauron,Death Metal,1997,Spain
+659,Amortization,Wormed,Death Metal,2003,Spain
+660,Planisphaerium,Wormed,Death Metal,2003,Spain
+661,Exodromos,Wormed,Death Metal,2013,Spain
+662,Krighsu,Wormed,Death Metal,2016,Spain
+663,Omegon,Wormed,Death Metal,2019,Spain
+664,An Oath to My Blood,Morifade,Power Metal,1999,Sweden
+665,Possession of Power,Morifade,Power Metal,2000,Sweden
+666,Empire of Souls,Morifade,Power Metal,2002,Sweden
+667,Advance,Morifade,Power Metal,2004,Sweden
+668,Spin Launch,Morifade,Power Metal,2006,Sweden
+669,The Power of the Night,Brainstorm,Power Metal,2005,Germany
+670,Soul Temptation,Brainstorm,Power Metal,2003,Germany
+671,Metus Mortis,Brainstorm,Power Metal,2001,Germany
+672,Unholy,Brainstorm,Power Metal,2008,Germany
+673,On the Spur of the Moment,Brainstorm,Power Metal,2011,Germany
+674,Firesoul,Brainstorm,Power Metal,2014,Germany
+675,Midnight Ghost,Brainstorm,Power Metal,2021,Germany
+676,Memories of a Time to Come,Epica,Symphonic Metal,2012,Netherlands
+677,We Still Take You with Us,Epica,Symphonic Metal,2022,Netherlands
+678,Omega,Epica,Symphonic Metal,2021,Netherlands
+679,Rage of Achilles,Rage,Power Metal,1998,Germany
+680,Unity,Rage,Power Metal,1999,Germany
+681,Welcome to the Other Side,Rage,Power Metal,2001,Germany
+682,Talk to the Dead,Rage,Power Metal,2006,Germany
+683,Soundchaser,Rage,Power Metal,2003,Germany
+684,Perfect Man,Rage,Heavy Metal,1988,Germany
+685,The Missing Link,Rage,Power Metal,1993,Germany
+686,End of All Days,Rage,Power Metal,1996,Germany
+687,Lingua Mortis,Rage,Symphonic Metal,1996,Germany
+688,Never Give Up,Rage,Heavy Metal,1992,Germany
+689,Trapped,Rage,Heavy Metal,1992,Germany
+690,Black in Mind,Rage,Power Metal,1995,Germany
+691,Execution Guaranteed,Rage,Power Metal,1987,Germany
+692,Reflections,Rage,Power Metal,2001,Germany
+693,Ghosts,Rage,Power Metal,2003,Germany
+694,Carved in Stone,Rage,Power Metal,1995,Germany
+695,Under Jolly Roger,Running Wild,Power Metal,1987,Germany
+696,Port Royal,Running Wild,Power Metal,1988,Germany
+697,Death or Glory,Running Wild,Power Metal,1989,Germany
+698,Blazon Stone,Running Wild,Power Metal,1991,Germany
+699,Pile of Skulls,Running Wild,Power Metal,1992,Germany
+700,Black Hand Inn,Running Wild,Power Metal,1994,Germany
+701,Masquerade,Running Wild,Power Metal,1995,Germany
+702,The Rivalry,Running Wild,Power Metal,1998,Germany
+703,Victory,Running Wild,Power Metal,2000,Germany
+704,The Brotherhood,Running Wild,Power Metal,2002,Germany
+705,Rogues en Vogue,Running Wild,Power Metal,2005,Germany
+706,Rapid Foray,Running Wild,Power Metal,2016,Germany
+707,Crossing the Blades,Running Wild,Power Metal,2019,Germany
+708,Blood on Blood,Running Wild,Power Metal,2021,Germany
+709,Primo Victoria,Sabaton,Power Metal,2005,Sweden
+710,Attero Dominatus,Sabaton,Power Metal,2006,Sweden
+711,The Art of War,Sabaton,Power Metal,2008,Sweden
+712,Coat of Arms,Sabaton,Power Metal,2010,Sweden
+713,Carolus Rex,Sabaton,Power Metal,2012,Sweden
+714,Heroes,Sabaton,Power Metal,2014,Sweden
+715,The Last Stand,Sabaton,Power Metal,2016,Sweden
+716,The Great War,Sabaton,Power Metal,2019,Sweden
+717,Heroes on Tour,Sabaton,Power Metal,2016,Sweden
+718,The War to End All Wars,Sabaton,Power Metal,2022,Sweden
+719,A Metal Classic,Edguy,Power Metal,2005,Germany
+720,Mandrake,Edguy,Power Metal,2001,Germany
+721,The Savage Poetry,Edguy,Power Metal,2000,Germany
+722,Theater of Salvation,Edguy,Power Metal,1999,Germany
+723,Vain Glory Opera,Edguy,Power Metal,1998,Germany
+724,Tinnitus Sanctus,Edguy,Heavy Metal,2008,Germany
+725,Age of the Joker,Edguy,Heavy Metal,2011,Germany
+726,Space Police,Edguy,Heavy Metal,2014,Germany
+727,Monuments to an Elegy,Smashing Pumpkins,Alternative Rock,2014,United States
+728,The Sound of Perseverance,Death,Progressive Death Metal,1998,United States
+729,Piece of Time,Atheist,Progressive Death Metal,1990,United States
+730,Timeghoul,Timeghoul,Death Metal,1992,United States
+731,Panoramic Twilight,Timeghoul,Death Metal,1992,United States
+732,Tumultuous Travelings,Timeghoul,Death Metal,1994,United States
+733,Thresholds,Nocturnus,Death Metal,1992,United States
+734,The Key,Nocturnus,Death Metal,1990,United States
+735,Monstrosity,Imperial Doom,Death Metal,1992,United States
+736,In Dark Purity,Monstrosity,Death Metal,1999,United States
+737,Millennium,Monstrosity,Death Metal,1996,United States
+738,Rise to Power,Monstrosity,Death Metal,2003,United States
+739,The Passage of Existence,Monstrosity,Death Metal,2018,United States
+740,Waking the Cadaver,Beyond Cops Beyond God,Death Metal,2009,United States
+741,Perverse Recollections of a Necromangler,Waking the Cadaver,Death Metal,2007,United States
+742,Authority Through Intimidation,Waking the Cadaver,Death Metal,2010,United States
+743,Remains of What Once Provoked Laughter,Waking the Cadaver,Death Metal,2012,United States
+744,Vindictive Miscreant,Waking the Cadaver,Death Metal,2016,United States
+745,Lychgate,Lychgate,Avant-garde Black Metal,2013,United Kingdom
+746,An Antidote for the Glass Pill,Lychgate,Avant-garde Black Metal,2015,United Kingdom
+747,The Contagion in Nine Steps,Lychgate,Avant-garde Black Metal,2018,United Kingdom
+748,Also sprach Futura,Lychgate,Avant-garde Black Metal,2020,United Kingdom
+749,Dødsskrik,Bömbers,Death Metal,2005,Norway
+750,Bleed Inside,Nattefrost,Black Metal,2004,Norway
+751,Blood & Vomit,Nattefrost,Black Metal,2004,Norway
+752,Terrorist,Nattefrost,Black Metal,2007,Norway
+753,Pain Prophet,Nattefrost,Black Metal,2008,Norway
+754,Possessed to Skate,Suicidal Tendencies,Crossover Thrash,1987,United States
+755,How Will I Laugh Tomorrow,Suicidal Tendencies,Crossover Thrash,1988,United States
+756,Lights Camera Revolution,Suicidal Tendencies,Crossover Thrash,1990,United States
+757,The Art of Rebellion,Suicidal Tendencies,Funk Metal,1992,United States
+758,Suicidal for Life,Suicidal Tendencies,Groove Metal,1994,United States
+759,Welcome to Your Violence,PRONG,Groove Metal,1987,United States
+760,Force Fed,PRONG,Groove Metal,1988,United States
+761,Beg to Differ,PRONG,Groove Metal,1990,United States
+762,Prove You Wrong,PRONG,Groove Metal,1991,United States
+763,Cleansing,PRONG,Groove Metal,1994,United States
+764,Rude Awakening,PRONG,Groove Metal,1996,United States
+765,Scorpio Rising,PRONG,Groove Metal,2003,United States
+766,Power of the Damager,PRONG,Groove Metal,2007,United States
+767,Carved into Stone,PRONG,Groove Metal,2012,United States
+768,Ruining Lives,PRONG,Groove Metal,2014,United States
+769,Zero Days,PRONG,Groove Metal,2017,United States
+770,Age of Defiance,PRONG,Groove Metal,2019,United States
+771,Below the Knee,PRONG,Groove Metal,2022,United States
+772,Black Metal,Venom,Black Metal,1982,United Kingdom
+773,Welcome to Hell,Venom,Black Metal,1981,United Kingdom
+774,At War with Satan,Venom,Black Metal,1984,United Kingdom
+775,Possessed,Venom,Black Metal,1985,United Kingdom
+776,Calm Before the Storm,Venom,Heavy Metal,1987,United Kingdom
+777,Prime Evil,Venom,Heavy Metal,1989,United Kingdom
+778,The Seven Gates of Hell,Venom,Black Metal,1985,United Kingdom
+779,Evil One,Possessed,Death Metal,1986,United States
+780,Beyond the Gates,Possessed,Death Metal,1986,United States
+781,The Eyes of Horror,Possessed,Death Metal,1987,United States
+782,Revelations of Oblivion,Possessed,Death Metal,2019,United States
+783,Seven Churches,Possessed,Death Metal,1985,United States
+784,Goat of Mendes,Acheron,Death Metal,1993,United States
+785,Rites of the Black Mass,Acheron,Black Metal,1992,United States
+786,Anti-God Anti-Christ,Acheron,Death Metal,1996,United States
+787,Those Who Have Risen,Acheron,Death Metal,1998,United States
+788,Xomaly,Acheron,Death Metal,2019,United States
+789,Of God and Country,Acheron,Death Metal,2005,United States
+790,Rebirth: Metamorphosing into Godhood,Acheron,Death Metal,2003,United States
+791,Compulsory Resurrection,Acheron,Death Metal,2000,United States
+792,Beyond the Gates of Hell,Acheron,Death Metal,1993,United States
+793,Satanic Victory,Acheron,Death Metal,2000,United States
+794,Warmarch,Goatwhore,Death Metal,2000,United States
+795,The Eclipse of Ages Into Black,Goatwhore,Death Metal,2000,United States
+796,A Haunting Curse,Goatwhore,Death Metal,2006,United States
+797,Carving Out the Eyes of God,Goatwhore,Death Metal,2009,United States
+798,Blood for the Master,Goatwhore,Death Metal,2012,United States
+799,Constricting Rage of the Merciless,Goatwhore,Death Metal,2014,United States
+800,Vengeful Ascension,Goatwhore,Death Metal,2017,United States
+801,Angels Hung from the Arches of Heaven,Goatwhore,Death Metal,2022,United States
+802,Abominator,Abominator,Black Metal,1999,Australia
+803,Evil Proclaimed,Abominator,Black Metal,2000,Australia
+804,Damnations Prophecy,Abominator,Black Metal,2003,Australia
+805,The Eternal Conflagration,Abominator,Black Metal,2009,Australia
+806,Nuclear War Now!,Proclamation,Black Metal,2006,Spain
+807,Execration of Cruel Bestiality,Proclamation,Black Metal,2008,Spain
+808,Triumph Strangling Domination,Proclamation,Black Metal,2009,Spain
+809,Nether Tombs of Abaddon,Proclamation,Black Metal,2011,Spain
+810,Obscure Fire Ritual,Proclamation,Black Metal,2014,Spain
+811,Behold the Devil,Proclamation,Black Metal,2016,Spain
+812,Black Plague,Bestiality,Black Metal,2001,Czech Republic
+813,The Triumph of Evil,Bestia Arcana,Black Metal,2010,United States
+814,Into the Night,Gehenna,Black Metal,1994,Norway
+815,First Spell,Gehenna,Black Metal,1994,Norway
+816,Malice,Gehenna,Black Metal,1996,Norway
+817,WW,Gehenna,Black Metal,1999,Norway
+818,Murder,Gehenna,Black Metal,2000,Norway
+819,The Task of Discernment,Gehenna,Black Metal,2000,Norway
+820,Negotium Perambulans in Tenebris,Gehenna,Black Metal,2000,Norway
+821,Adimiron Black,Gehenna,Black Metal,2000,Norway
+822,Unravel,Gehenna,Black Metal,2013,Norway
+823,Labyrinthian Constellation,Wolves in the Throne Room,Atmospheric Black Metal,2011,United States
+824,Black Cascade,Wolves in the Throne Room,Atmospheric Black Metal,2009,United States
+825,Two Hunters,Wolves in the Throne Room,Atmospheric Black Metal,2007,United States
+826,Celestite,Wolves in the Throne Room,Atmospheric Black Metal,2014,United States
+827,Primordial Arcana,Wolves in the Throne Room,Atmospheric Black Metal,2021,United States
+828,Thrice Woven,Wolves in the Throne Room,Atmospheric Black Metal,2017,United States
+829,Malveillance,Alcest,Shoegaze Black Metal,2005,France
+830,Souvenirs d'un autre monde,Alcest,Post-Black Metal,2007,France
+831,Écailles de lune,Alcest,Post-Black Metal,2010,France
+832,Les Voyages de l'Âme,Alcest,Post-Black Metal,2012,France
+833,Shelter,Alcest,Post-Black Metal,2014,France
+834,Kodama,Alcest,Post-Black Metal,2016,France
+835,Spiritual Instinct,Alcest,Post-Black Metal,2019,France
+836,Les Chants de l'Aurore,Alcest,Post-Black Metal,2023,France
+837,Deathcrush,Mayhem,Black Metal,1987,Norway
+838,Ceremony and Devotion,Bölzer,Black Metal,2017,Switzerland
+839,Hero,Bölzer,Black Metal,2016,Switzerland
+840,Aura,Bölzer,Black Metal,2013,Switzerland
+841,Soma,Bölzer,Black Metal,2014,Switzerland
+842,Roman Acupuncture,Bölzer,Black Metal,2013,Switzerland
+843,Lust,Portal,Death Metal,2003,Australia
+844,Outre,Portal,Death Metal,2007,Australia
+845,Swarth,Portal,Death Metal,2009,Australia
+846,Vexovoid,Portal,Death Metal,2013,Australia
+847,Ion,Portal,Death Metal,2018,Australia
+848,Hagbullet,Portal,Death Metal,2021,Australia
+849,Phlegeton,Phlegeton,Death Metal,1993,Spain
+850,Abstruse Speculations,Phlegeton,Death Metal,1996,Spain
+851,Spectral Shadows,Phlegeton,Death Metal,2002,Spain
+852,In Ancient Beliefs,Phlegeton,Death Metal,1998,Spain
+853,Purification Death,Sinister,Death Metal,1992,Netherlands
+854,Cross the Styx,Sinister,Death Metal,1992,Netherlands
+855,Diabolical Summoning,Sinister,Death Metal,1993,Netherlands
+856,Hate,Sinister,Death Metal,1995,Netherlands
+857,Bastard Saints,Sinister,Death Metal,1996,Netherlands
+858,Creative Killings,Sinister,Death Metal,2001,Netherlands
+859,Aggressive Measures,Sinister,Death Metal,1998,Netherlands
+860,Hate,Sinister,Death Metal,1995,Netherlands
+861,The Bloodground Society,Sinister,Death Metal,2023,Netherlands
+862,Black Death,Ossian,Heavy Metal,1984,Hungary
+863,Gyilkos az ej,Ossian,Heavy Metal,1985,Hungary
+864,Acela,Ossian,Heavy Metal,1988,Hungary
+865,Ultima Ratio,Ossian,Heavy Metal,1990,Hungary
+866,Csend,Ossian,Heavy Metal,1994,Hungary
+867,The Omega Sanction,Axis of Advance,Black Metal,2004,Canada
+868,Obey,Axis of Advance,Black Metal,2002,Canada
+869,Contempt,Axis of Advance,Black Metal,2001,Canada
+870,Purification Through Violence,Axis of Advance,Black Metal,2005,Canada
+871,Strike,Axis of Advance,Black Metal,2007,Canada
+872,Obliteration,Obliteration,Death Metal,2008,Norway
+873,Nekropsalms,Obliteration,Death Metal,2009,Norway
+874,Black Death Horizon,Obliteration,Death Metal,2013,Norway
+875,Cenotaph Obscure,Obliteration,Death Metal,2019,Norway
+876,De Profundis,Varathron,Black Metal,1993,Greece
+877,His Majesty at the Swamp,Varathron,Black Metal,1993,Greece
+878,Walpurgisnacht,Varathron,Black Metal,1995,Greece
+879,Sceptre of Sovereignty,Varathron,Black Metal,1999,Greece
+880,Stygian Forces of Scorn,Varathron,Black Metal,2009,Greece
+881,Untrodden Corridors of Hades,Varathron,Black Metal,2014,Greece
+882,Patriarchs of Evil,Varathron,Black Metal,2018,Greece
+883,At the Mountains of Madness,Necromantia,Black Metal,1994,Greece
+884,Scarlet Evil Witching Black,Necromantia,Black Metal,1995,Greece
+885,Ancient Pride,Necromantia,Black Metal,1997,Greece
+886,Four of the Apocalypse,Rotting Christ,Black Metal,1994,Greece
+887,Thy Mighty Contract,Rotting Christ,Black Metal,1993,Greece
+888,Non Serviam,Rotting Christ,Black Metal,1994,Greece
+889,Triarchy of the Lost Lovers,Rotting Christ,Black Metal,1996,Greece
+890,A Dead Poem,Rotting Christ,Gothic Metal,1997,Greece
+891,Sleep of the Angels,Rotting Christ,Gothic Metal,1999,Greece
+892,Genesis,Rotting Christ,Black Metal,2002,Greece
+893,Sanctus Diavolos,Rotting Christ,Black Metal,2004,Greece
+894,Theogonia,Rotting Christ,Black Metal,2007,Greece
+895,Aealo,Rotting Christ,Black Metal,2010,Greece
+896,Kata Ton Daimona Eaytoy,Rotting Christ,Black Metal,2013,Greece
+897,Rituals,Rotting Christ,Black Metal,2016,Greece
+898,The Heretics,Rotting Christ,Black Metal,2019,Greece
+899,Pro Xristou,Rotting Christ,Black Metal,2023,Greece
+900,Extreme Aggression,Kreator,Thrash Metal,1989,Germany
+901,Coma of Souls,Kreator,Thrash Metal,1990,Germany
+902,Pleasure to Kill,Kreator,Thrash Metal,1986,Germany
+903,Terrible Certainty,Kreator,Thrash Metal,1987,Germany
+904,Renewal,Kreator,Groove Metal,1992,Germany
+905,Cause for Conflict,Kreator,Thrash Metal,1995,Germany
+906,Enemy of God,Kreator,Thrash Metal,2005,Germany
+907,Hordes of Chaos,Kreator,Thrash Metal,2009,Germany
+908,Phantom Antichrist,Kreator,Thrash Metal,2012,Germany
+909,Gods of Violence,Kreator,Thrash Metal,2017,Germany
+910,Hate über alles,Kreator,Thrash Metal,2022,Germany
+911,In the Sign of Evil,Sodom,Black Metal,1984,Germany
+912,Obsessed by Cruelty,Sodom,Black Metal,1986,Germany
+913,Persecution Mania,Sodom,Thrash Metal,1987,Germany
+914,Agent Orange,Sodom,Thrash Metal,1989,Germany
+915,Better Off Dead,Sodom,Thrash Metal,1990,Germany
+916,Tapping the Vein,Sodom,Thrash Metal,1992,Germany
+917,Get What You Deserve,Sodom,Thrash Metal,1994,Germany
+918,Decision Day,Sodom,Thrash Metal,2016,Germany
+919,Genesis XIX,Sodom,Thrash Metal,2020,Germany
+920,Tyranny of Souls,Sodom,Thrash Metal,2006,Germany
+921,Masquerade in Blood,Sodom,Thrash Metal,1995,Germany
+922,Eternal Devastation,Destruction,Thrash Metal,1986,Germany
+923,Sentence of Death,Destruction,Thrash Metal,1984,Germany
+924,Release from Agony,Destruction,Thrash Metal,1987,Germany
+925,Mad Butcher,Destruction,Thrash Metal,1987,Germany
+926,Cracked Brain,Destruction,Thrash Metal,1990,Germany
+927,The Antichrist,Destruction,Thrash Metal,2001,Germany
+928,Metal Discharge,Destruction,Thrash Metal,2003,Germany
+929,Inventor of Evil,Destruction,Thrash Metal,2005,Germany
+930,D.E.V.O.L.U.T.I.O.N,Destruction,Thrash Metal,2008,Germany
+931,Day of Reckoning,Destruction,Thrash Metal,2011,Germany
+932,Spiritual Genocide,Destruction,Thrash Metal,2012,Germany
+933,Born to Perish,Destruction,Thrash Metal,2019,Germany
+934,Diabolical,Destruction,Thrash Metal,2022,Germany
+935,Walls of Jericho,Helloween,Power Metal,1985,Germany
+936,Sign of the Hammer,Manowar,Heavy Metal,1984,United States
+937,Hail to England,Manowar,Heavy Metal,1984,United States
+938,Into Glory Ride,Manowar,Heavy Metal,1983,United States
+939,Battle Hymns,Manowar,Heavy Metal,1982,United States
+940,Fighting the World,Manowar,Heavy Metal,1987,United States
+941,Kings of Metal,Manowar,Heavy Metal,1988,United States
+942,The Triumph of Steel,Manowar,Heavy Metal,1992,United States
+943,Louder Than Hell,Manowar,Heavy Metal,1996,United States
+944,Warriors of the World,Manowar,Heavy Metal,2002,United States
+945,Gods of War,Manowar,Heavy Metal,2007,United States
+946,The Lord of Steel,Manowar,Heavy Metal,2012,United States
+947,Hellion,Hellion,Heavy Metal,1983,United States
+948,Screams in the Night,Hellion,Heavy Metal,1987,United States
+949,Tandem,Attacker,Heavy Metal,1985,United States
+950,Battle at Helm's Deep,Attacker,Heavy Metal,1985,United States
+951,The Second Coming,Attacker,Heavy Metal,1988,United States
+952,Soul Taker,Attacker,Heavy Metal,2007,United States
+953,Giants of the Earth,Attacker,Heavy Metal,2013,United States
+954,Hell Has No Mercy,Axehammer,Heavy Metal,1986,United States
+955,The Jaws of Predator,Tyrant,Heavy Metal,1984,United States
+956,Running Hot,Tyrant,Heavy Metal,1981,United States
+957,Tyrant,Tyrant,Heavy Metal,1985,United States
+958,Reclaim the Flame,Omen,Heavy Metal,1984,United States
+959,Battle Cry,Omen,Heavy Metal,1984,United States
+960,Warning of Danger,Omen,Heavy Metal,1985,United States
+961,Nightmares,Omen,Heavy Metal,1987,United States
+962,Escape to Nowhere,Omen,Heavy Metal,1988,United States
+963,Teeth of the Hydra,Omen,Heavy Metal,1997,United States
+964,Reopening the Wound,Omen,Heavy Metal,2011,United States
+965,Here We Go Again,Omen,Heavy Metal,2019,United States
+966,The Speed Freak,Exciter,Speed Metal,1984,Canada
+967,Heavy Metal Maniac,Exciter,Speed Metal,1983,Canada
+968,Violence and Force,Exciter,Speed Metal,1984,Canada
+969,Long Live the Loud,Exciter,Speed Metal,1985,Canada
+970,Unveiling the Wicked,Exciter,Speed Metal,1986,Canada
+971,Spectral Rider,Exciter,Speed Metal,2022,Canada
+972,Anthology of the Dark,Abysmal Dawn,Death Metal,2006,United States
+973,Leveling the Plane of Existence,Abysmal Dawn,Death Metal,2011,United States
+974,Obsolescence,Abysmal Dawn,Death Metal,2014,United States
+975,Phylogenesis,Abysmal Dawn,Death Metal,2020,United States
+976,Servants of the Void,Altars of Grief,Gothic Doom Metal,2018,Canada
+977,Iris,Altars of Grief,Gothic Doom Metal,2018,Canada
+978,Reaching Quiet,Altars of Grief,Gothic Doom Metal,2022,Canada
+979,Wolves in the Throne Room,Two Hunters,Atmospheric Black Metal,2007,United States
+980,Celestial Lineage,Wolves in the Throne Room,Atmospheric Black Metal,2011,United States
+981,War Iron,War Iron,Black Metal,2006,United States
+982,Bestial Cremation,Bestial Mockery,Black Metal,2003,Sweden
+983,Gospel of the Insane,Bestial Mockery,Black Metal,2004,Sweden
+984,Master of Cruelty,Bestial Mockery,Black Metal,2006,Sweden
+985,Chains,Belphegor,Black Metal,1997,Austria
+986,The Last Supper,Belphegor,Black Metal,1995,Austria
+987,Blutsabbath,Belphegor,Black Metal,1997,Austria
+988,Infernal Live Orgasm,Belphegor,Black Metal,2002,Austria
+989,Lucifer Incestus,Belphegor,Black Metal,2003,Austria
+990,Goatreich - Fleshcult,Belphegor,Black Metal,2005,Austria
+991,Pestapokalypse VI,Belphegor,Black Metal,2006,Austria
+992,Bondage Goat Zombie,Belphegor,Black Metal,2008,Austria
+993,Walpurgis Rites - Hexenwahn,Belphegor,Black Metal,2009,Austria
+994,Blood Magick Necromance,Belphegor,Black Metal,2011,Austria
+995,Der Sieg des Lichts,Belphegor,Black Metal,2014,Austria
+996,Conjuring the Dead,Belphegor,Black Metal,2014,Austria
+997,Totenritual,Belphegor,Black Metal,2017,Austria
+998,The Devils,Belphegor,Black Metal,2019,Austria
+999,Messe Noire,Belphegor,Black Metal,2021,Austria
+1000,Empire of the Fallen,Belphegor,Black Metal,2024,Austria
+1001,The Awakening,Septicflesh,Symphonic Death Metal,2003,Greece
+1002,Communion,Septicflesh,Symphonic Death Metal,2008,Greece
+1003,The Great Mass,Septicflesh,Symphonic Death Metal,2011,Greece
+1004,Titan,Septicflesh,Symphonic Death Metal,2014,Greece
+1005,Codex Omega,Septicflesh,Symphonic Death Metal,2017,Greece
+1006,Revolution DNA,Septicflesh,Symphonic Death Metal,1999,Greece
+1007,A Fallen Temple,Septicflesh,Death-Doom Metal,1994,Greece
+1008,Temple of the Lost Race,Septicflesh,Death-Doom Metal,1991,Greece
+1009,Esoptron,Septicflesh,Death-Doom Metal,1995,Greece
+1010,Ophidian Wheel,Septicflesh,Gothic Metal,1997,Greece
+1011,Mystic Places of Dawn,Septicflesh,Death-Doom Metal,1994,Greece
+1012,Summoning the Dead,Suffocation,Death Metal,2023,United States
+1013,Hymns from the Apocrypha,Suffocation,Death Metal,2023,United States
+1014,Souls to Deny,Suffocation,Death Metal,2004,United States
+1015,Pinnacle of Bedlam,Suffocation,Death Metal,2013,United States
+1016,Blood Oath,Suffocation,Death Metal,2009,United States
+1017,Despise the Sun,Suffocation,Death Metal,1998,United States
+1018,Human Waste,Suffocation,Death Metal,1991,United States
+1019,Torn into Enthrallment,Suffocation,Death Metal,1995,United States
+1020,Close to a World Below,Immolation,Death Metal,2000,United States

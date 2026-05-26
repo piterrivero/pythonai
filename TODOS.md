@@ -38,12 +38,12 @@
 
 > Replicar el pipeline completo del Spring demo: indexing + query.
 
-- [ ] **Embeddings con Anthropic** — `client.embeddings.create()` (o `voyage-ai` para embeddings de mayor calidad)
-- [ ] **Embeddings locales** — `sentence-transformers` con `all-MiniLM-L6-v2` (mismo modelo que Spring)
-- [ ] **pgvector con Python** — `pip install pgvector psycopg2`; insertar y consultar vectores
+- [x] **Embeddings locales** — modelo ONNX local (all-MiniLM-L6-v2, mismo fichero que Spring)
+- [x] **pgvector con Python** — `pgvector psycopg2`; consultar vectores ya indexados por Spring
+- [x] **Pipeline RAG manual** — embed query → similarity search → build prompt → Claude genera
+- [ ] **Embeddings con Anthropic/Voyage AI** — pendiente (bloqueado por Zscaler en este entorno)
 - [ ] **ChromaDB** — vector store in-memory/local, ideal para prototipos rápidos sin PostgreSQL
 - [ ] **FAISS** — librería de búsqueda vectorial de Meta, muy rápida, sin servidor
-- [ ] **Pipeline RAG manual** — embed query → similarity search → build prompt → Claude genera
 - [ ] **Comparación: ChromaDB vs pgvector vs FAISS** — cuándo usar cada uno
 
 ---
