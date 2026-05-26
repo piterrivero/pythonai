@@ -25,12 +25,12 @@
 
 > Exactamente los mismos patrones del Spring demo, ahora en Python puro.
 
-- [ ] **System prompt** — `{"role": "system", "content": "..."}` o parámetro `system=` en Anthropic SDK
-- [ ] **Structured output** — forzar JSON en respuesta; parsear con `json.loads()` o Pydantic `.model_validate_json()`
-- [ ] **Few-shot prompting** — incluir ejemplos input→output en el prompt
-- [ ] **Chain of Thought** — pedir razonamiento explícito paso a paso antes de responder
-- [ ] **Prompt templates** — Jinja2 para templates con variables (equivalente a los `.st` files de Spring AI)
-- [ ] **Prompt management** — Langfuse SDK Python (`langfuse` package) — gestionar prompts desde UI con fallback local
+- [x] **System prompt** — `{"role": "system", "content": "..."}` o parámetro `system=` en Anthropic SDK
+- [x] **Structured output** — forzar JSON en respuesta; parsear con `json.loads()` o Pydantic `.model_validate_json()`
+- [x] **Few-shot prompting** — incluir ejemplos input→output en el prompt
+- [x] **Chain of Thought** — pedir razonamiento explícito paso a paso antes de responder
+- [x] **Prompt templates** — Jinja2 para templates con variables (equivalente a los `.st` files de Spring AI)
+- [x] **Prompt management** — Langfuse SDK Python (`langfuse` package) — gestionar prompts desde UI con fallback local
 
 ---
 
