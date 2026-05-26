@@ -1,24 +1,25 @@
 """
 Punto 2 — RAG manual
 ======================
-Pipeline completo sin framework: embed → search → generate.
+Pipeline completo sin framework: embed → store → search → generate.
 
-Spring demo → Python equivalente:
-  OnnxModelRunner (JVM)           → onnxruntime (Python) — mismo fichero model.onnx
-  VectorStore (pgvector)          → psycopg2 + pgvector directo
-  QuestionAnswerAdvisor           → manual: embed → SQL → prompt → Claude
+Stack 100% Python:
+  Embeddings: modelo ONNX local (all-MiniLM-L6-v2, mismo que usaba Spring)
+  Vector store: ChromaDB — el estándar de facto en Python, zero config
+  LLM: Claude via Anthropic SDK
 
-Reutilizamos exactamente:
-  - El mismo model.onnx que usa Spring (copiado de embedding-model/)
-  - La misma tabla vector_store con los 1020 discos ya indexados
-  - El mismo algoritmo de mean pooling que hace Spring AI internamente
+vs Spring demo:
+  OnnxModelRunner (JVM)     → onnxruntime (Python)   — mismo model.onnx
+  pgvector + PostgreSQL     → ChromaDB               — sin servidor, corre en proceso
+  QuestionAnswerAdvisor     → manual: embed → search → prompt → Claude
 
 Pasos del pipeline RAG:
-  1. Indexing (ya hecho por Spring): texto → embedding → pgvector
-  2. Query: embed query → similarity search → build prompt → Claude
+  Indexing: CSV → embed cada disco → guardar en ChromaDB  (se hace una vez)
+  Query:    embed query → similarity search → build prompt → Claude genera
 """
 
 import os
+import csv
 import numpy as np
 
 import truststore
@@ -26,63 +27,116 @@ truststore.inject_into_ssl()
 
 from dotenv import load_dotenv
 import anthropic
-import psycopg2
-from pgvector.psycopg2 import register_vector
+import chromadb
 import onnxruntime as ort
 from transformers import BertTokenizer
 
 load_dotenv()
 
 client = anthropic.Anthropic()
-DB_URL = "postgresql://app:app@localhost:5432/appdb"
 MODEL_DIR = os.path.join(os.path.dirname(__file__), "..", "embedding-model")
+CSV_PATH  = os.path.join(os.path.dirname(__file__), "..", "metal_discs.csv")
+
+# ChromaDB persiste en disco — si ya indexamos, no lo repite al reiniciar
+CHROMA_DIR = os.path.join(os.path.dirname(__file__), "..", ".chromadb")
 
 
 # ─────────────────────────────────────────────────────────────────
-# Modelo de embeddings local (mismo que usa Spring)
+# Modelo de embeddings local (ONNX)
 # ─────────────────────────────────────────────────────────────────
 
 print("Cargando modelo de embeddings local (ONNX)...")
-tokenizer = BertTokenizer.from_pretrained(MODEL_DIR, local_files_only=True)
+tokenizer    = BertTokenizer.from_pretrained(MODEL_DIR, local_files_only=True)
 onnx_session = ort.InferenceSession(os.path.join(MODEL_DIR, "model.onnx"))
 print("Modelo cargado.")
 
 
 def embed(text: str) -> list[float]:
-    """
-    Convierte texto en un vector de 384 dimensiones.
-    Replica exactamente lo que hace Spring AI con OnnxModelRunner:
-      1. Tokenizar con BertTokenizer
-      2. Pasar por el modelo ONNX
-      3. Mean pooling sobre los token embeddings (ignorando padding)
-    """
-    encoded = tokenizer(
-        text,
-        max_length=512,
-        padding="max_length",
-        truncation=True,
-        return_tensors="np"
-    )
-
+    """Tokenizar → ONNX → mean pooling → normalizar. Equivalente a SentenceTransformer.encode()"""
+    encoded = tokenizer(text, max_length=512, padding="max_length",
+                        truncation=True, return_tensors="np")
     outputs = onnx_session.run(None, {
-        "input_ids": encoded["input_ids"].astype(np.int64),
+        "input_ids":      encoded["input_ids"].astype(np.int64),
         "attention_mask": encoded["attention_mask"].astype(np.int64),
         "token_type_ids": encoded["token_type_ids"].astype(np.int64),
     })
-
-    # last_hidden_state: [1, seq_len, 384]
-    token_embeddings = outputs[0][0]             # [seq_len, 384]
-    mask = encoded["attention_mask"][0]          # [seq_len]
-
-    # Mean pooling — promedia solo los tokens reales (mask=1), ignora el padding
-    mask_expanded = mask[:, np.newaxis].astype(np.float32)
-    sum_embeddings = np.sum(token_embeddings * mask_expanded, axis=0)
-    sum_mask = np.clip(mask_expanded.sum(axis=0), a_min=1e-9, a_max=None)
-    vector = sum_embeddings / sum_mask
-
-    # Normalizar a longitud 1 (cosine similarity equivale a dot product con vectores normalizados)
+    token_embeddings = outputs[0][0]
+    mask = encoded["attention_mask"][0][:, np.newaxis].astype(np.float32)
+    vector = np.sum(token_embeddings * mask, axis=0) / np.clip(mask.sum(axis=0), 1e-9, None)
     vector = vector / np.linalg.norm(vector)
     return vector.tolist()
+
+
+# ─────────────────────────────────────────────────────────────────
+# ChromaDB — indexar y consultar
+# ─────────────────────────────────────────────────────────────────
+
+def get_collection() -> chromadb.Collection:
+    """
+    Devuelve la colección ChromaDB con los 1020 discos.
+    Si ya está indexada en disco, la carga directamente (no re-indexa).
+
+    ChromaDB guarda los datos en .chromadb/ — equivalente al volumen de pgvector,
+    pero sin servidor: corre dentro del mismo proceso Python.
+    """
+    db = chromadb.PersistentClient(path=CHROMA_DIR)
+    collection = db.get_or_create_collection(
+        name="metal_discs",
+        metadata={"hnsw:space": "cosine"}  # búsqueda por similitud coseno
+    )
+
+    # Si la colección está vacía, indexamos desde el CSV
+    if collection.count() == 0:
+        print("Indexando 1020 discos en ChromaDB (primera vez)...")
+        _index_csv(collection)
+        print(f"Indexado: {collection.count()} documentos ✓")
+    else:
+        print(f"ChromaDB cargado: {collection.count()} documentos ya indexados.")
+
+    return collection
+
+
+def _index_csv(collection: chromadb.Collection):
+    """Lee metal_discs.csv y guarda cada disco en ChromaDB con su embedding."""
+    ids, embeddings, documents, metadatas = [], [], [], []
+
+    with open(CSV_PATH, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            # El texto a vectorizar es el mismo que usaba Spring: "title band genre"
+            text = f"{row['title']} {row['band']} {row['genre']}"
+
+            ids.append(row["idDisco"])
+            embeddings.append(embed(text))
+            documents.append(text)
+            metadatas.append({
+                "title":   row["title"],
+                "band":    row["band"],
+                "genre":   row["genre"],
+                "year":    int(row["year"]),
+                "country": row["country"],
+            })
+
+    # ChromaDB acepta lotes — insertamos todo de una vez
+    collection.add(ids=ids, embeddings=embeddings, documents=documents, metadatas=metadatas)
+
+
+def chroma_search(collection: chromadb.Collection, query: str, top_k: int = 5) -> list[dict]:
+    """
+    Busca los top_k discos más similares a la query.
+    Equivalente a vectorStore.similaritySearch(query, k) en Spring AI,
+    o a la query SQL con <=> que hacíamos con pgvector.
+    """
+    query_vector = embed(query)
+    results = collection.query(query_embeddings=[query_vector], n_results=top_k)
+
+    return [
+        {
+            "metadata":   results["metadatas"][0][i],
+            "document":   results["documents"][0][i],
+            "distance":   results["distances"][0][i],   # distancia coseno (0=idéntico, 2=opuesto)
+        }
+        for i in range(len(results["ids"][0]))
+    ]
 
 
 # ─────────────────────────────────────────────────────────────────
@@ -91,17 +145,14 @@ def embed(text: str) -> list[float]:
 
 def embeddings_demo():
     print("\n=== 1. Embeddings con modelo ONNX local ===")
-
     texts = [
         "thrash metal fast aggressive Germany",
         "black metal norway cold atmospheric",
         "jazz smooth saxophone piano",
     ]
-
     vectors = [embed(t) for t in texts]
-
     for text, v in zip(texts, vectors):
-        print(f"  '{text[:40]}' → vector[{len(v)} dims], primeros 4: {[round(x, 4) for x in v[:4]]}")
+        print(f"  '{text}' → {len(v)} dims, primeros 4: {[round(x,4) for x in v[:4]]}")
 
     def cosine_sim(a, b):
         return float(np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b)))
@@ -112,70 +163,38 @@ def embeddings_demo():
 
 
 # ─────────────────────────────────────────────────────────────────
-# 2. pgvector — búsqueda por similitud
+# 2. ChromaDB — búsqueda por similitud
 # ─────────────────────────────────────────────────────────────────
 
-def pgvector_search(query: str, top_k: int = 5) -> list[dict]:
-    """
-    Embed la query y busca los top_k documentos más similares.
-    Equivalente a vectorStore.similaritySearch(query, k) en Spring AI.
-    Los embeddings ya están en pgvector — los calculó Spring al arrancar.
-    """
-    query_vector = embed(query)
-
-    conn = psycopg2.connect(DB_URL)
-    register_vector(conn)
-    try:
-        with conn.cursor() as cur:
-            # <=> es el operador de distancia coseno de pgvector
-            cur.execute("""
-                SELECT content, metadata, 1 - (embedding <=> %s::vector) AS similarity
-                FROM vector_store
-                ORDER BY embedding <=> %s::vector
-                LIMIT %s
-            """, (query_vector, query_vector, top_k))
-
-            return [
-                {"content": row[0], "metadata": row[1], "similarity": float(row[2])}
-                for row in cur.fetchall()
-            ]
-    finally:
-        conn.close()
-
-
-def pgvector_demo():
-    print("\n=== 2. pgvector — búsqueda por similitud ===")
-
+def chroma_demo(collection):
+    print("\n=== 2. ChromaDB — búsqueda por similitud ===")
     query = "fast aggressive thrash metal from Germany"
-    results = pgvector_search(query, top_k=5)
-
+    results = chroma_search(collection, query, top_k=5)
     print(f"Query: '{query}'")
     for r in results:
-        meta = r["metadata"]
-        print(f"  [{r['similarity']:.3f}] {meta['band']} — {meta['title']} ({meta['year']}) [{meta['genre']}]")
+        m = r["metadata"]
+        print(f"  [dist={r['distance']:.3f}] {m['band']} — {m['title']} ({m['year']}) [{m['genre']}]")
 
 
 # ─────────────────────────────────────────────────────────────────
 # 3. Pipeline RAG completo
 # ─────────────────────────────────────────────────────────────────
 
-def rag_query(user_query: str, top_k: int = 5) -> str:
+def rag_query(collection, user_query: str, top_k: int = 5) -> str:
     """
-    Pipeline RAG completo — equivalente a lo que hace QuestionAnswerAdvisor en Spring:
+    Pipeline RAG completo:
       1. Embed la query
-      2. Recuperar documentos relevantes de pgvector
-      3. Inyectar documentos como contexto en el prompt (el "augmentation" de RAG)
-      4. Claude genera la respuesta anclada en el contexto
+      2. Recuperar documentos relevantes de ChromaDB
+      3. Inyectar como contexto en el prompt (el "augmentation" de RAG)
+      4. Claude genera la respuesta anclada en los datos reales
     """
-    docs = pgvector_search(user_query, top_k=top_k)
-
+    docs = chroma_search(collection, user_query, top_k=top_k)
     context = "\n".join(
         f"- {d['metadata']['band']} — {d['metadata']['title']} "
         f"({d['metadata']['year']}) [{d['metadata']['genre']}, {d['metadata']['country']}]"
         for d in docs
     )
-
-    prompt = f"""Eres un experto en música metal. Responde basándote ÚNICAMENTE en los discos del catálogo.
+    prompt = f"""Eres un experto en música metal. Responde basándote ÚNICAMENTE en el catálogo.
 Si la respuesta no está en el catálogo, dilo claramente.
 
 Catálogo relevante:
@@ -185,30 +204,28 @@ Pregunta: {user_query}
 
 Responde en español con recomendaciones concretas del catálogo."""
 
-    message = client.messages.create(
+    msg = client.messages.create(
         model="claude-haiku-4-5-20251001",
         max_tokens=512,
         messages=[{"role": "user", "content": prompt}]
     )
-    return message.content[0].text
+    return msg.content[0].text
 
 
-def rag_demo():
+def rag_demo(collection):
     print("\n=== 3. Pipeline RAG completo ===")
-
     for query in ["thrash metal alemán de los 80", "black metal noruego atmosférico"]:
         print(f"\nQuery: '{query}'")
         print("-" * 50)
-        print(rag_query(query))
+        print(rag_query(collection, query))
 
 
 # ─────────────────────────────────────────────────────────────────
 # 4. RAG vs LLM solo
 # ─────────────────────────────────────────────────────────────────
 
-def rag_vs_llm_demo():
+def rag_vs_llm_demo(collection):
     print("\n=== 4. RAG vs LLM solo ===")
-
     query = "doom metal finlandés de los 90"
 
     print("[ LLM solo — puede alucinar ]")
@@ -220,7 +237,7 @@ def rag_vs_llm_demo():
     print(msg.content[0].text)
 
     print(f"\n[ RAG — anclado en catálogo de 1020 discos ]")
-    print(rag_query(query))
+    print(rag_query(collection, query))
 
     print("\n→ RAG ancla la respuesta en datos reales del catálogo")
     print("→ LLM solo puede inventar discos que no existen")
@@ -231,9 +248,11 @@ def rag_vs_llm_demo():
 # ─────────────────────────────────────────────────────────────────
 
 if __name__ == "__main__":
-    embeddings_demo()
-    pgvector_demo()
-    rag_demo()
-    rag_vs_llm_demo()
+    collection = get_collection()  # carga o indexa ChromaDB
 
-    print("\n✓ Punto 2 completado — RAG manual")
+    embeddings_demo()
+    chroma_demo(collection)
+    rag_demo(collection)
+    rag_vs_llm_demo(collection)
+
+    print("\n✓ Punto 2 completado — RAG manual con ChromaDB")
